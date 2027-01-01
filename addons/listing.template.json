@@ -1,0 +1,24 @@
+{
+  "id": "REPLACE_ME.com.yourname.addon-id",
+  "name": "REPLACE_ME Addon Title",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_app_version": "0.2.3",
+  "author": "REPLACE_ME Your name or studio",
+  "description": "REPLACE_ME One or two sentences shown on the Browse row and the addon page.",
+  "category": "tool",
+  "updated_at": "2026-12-31T00:00:00Z",
+  "capabilities": [
+    "page:REPLACE_ME_page_id"
+  ],
+  "download_url": "https://github.com/REPLACE_ME/REPLACE_ME/releases/download/v1.0.0/REPLACE_ME-1.0.0.zip",
+  "sha256": "REPLACE_ME_lowercase_hex_sha256_of_the_zip_64_chars",
+  "size_bytes": 0,
+  "icon_url": "https://raw.githubusercontent.com/REPLACE_ME/REPLACE_ME/main/screenshots/REPLACE_ME/icon.png",
+  "homepage": "https://github.com/REPLACE_ME/REPLACE_ME",
+  "signature": null,
+  "screenshots": [
+    "https://raw.githubusercontent.com/REPLACE_ME/REPLACE_ME/main/screenshots/REPLACE_ME/1.png",
+    "https://raw.githubusercontent.com/REPLACE_ME/REPLACE_ME/main/screenshots/REPLACE_ME/2.png"
+  ]
+}

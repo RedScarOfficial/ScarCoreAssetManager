@@ -1,0 +1,28 @@
+{
+  "registry_version": 1,
+  "generated_at": "2026-12-31T00:00:00Z",
+  "addons": [
+    {
+      "id": "net.redscar.sprite-extractor",
+      "name": "Sprite Extractor",
+      "version": "1.0.0",
+      "api_version": 1,
+      "min_app_version": "0.1.0",
+      "author": "Red Scar",
+      "description": "Detect sprites on a sheet, knock out border-connected background, and export each sprite as a PNG with alpha.",
+      "category": "process",
+      "updated_at": "2026-12-20T23:07:02Z",
+      "capabilities": [
+        "page:extract"
+      ],
+      "download_url": "https://raw.githubusercontent.com/RedScarOfficial/ScarCore/main/addons/packages/sprite-extractor-1.0.0.zip",
+      "sha256": "270eae7800075fd8d87fed4dfb937cb2345853e202bbc5419c91cd5664d90f8b",
+      "size_bytes": 1334983,
+      "icon_url": null,
+      "homepage": "https://github.com/RedScarOfficial/ScarCore",
+      "signature": null,
+      "screenshots": []
+    }
+  ],
+  "blocklist": []
+}
